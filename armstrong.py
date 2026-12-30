@@ -17,6 +17,6 @@ while num > 0:
     num = int(num / 10)
 
 if pow_sum == inum:
-    print("Angstrom number")
+    print("Armstrong number")
 else:
-    print("Not angstrom number")
+    print("Not armstrong number")
